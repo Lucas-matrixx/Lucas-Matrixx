@@ -137,7 +137,6 @@ Projeto de Análise Exploratória de Dados (EDA) desenvolvido com o objetivo de 
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=Lucas-matrixx&show_icons=true&theme=chartreuse-dark"/>
   <img height="170em" src="https://streak-stats.demolab.com?user=Lucas-matrixx&theme=chartreuse-dark"/>
 </p>
 
